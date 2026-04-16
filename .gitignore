@@ -1,3 +1,5 @@
 node_modules/
 .idea/
 board.js
+*.map
+*.d.ts
